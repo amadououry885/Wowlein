@@ -1,0 +1,22 @@
+{
+  "appName": "Wowlein",
+  "languages": "Idiomas",
+  "questions": "Perguntas",
+  "learn": "Aprender",
+  "videos": "Vídeos",
+  "vocabulary": "Vocabulário",
+  "askQuestion": "Fazer pergunta",
+  "interfaceLanguage": "Idioma",
+  "changeLanguage": "Mudar idioma",
+  "playAudio": "Reproduzir áudio",
+  "checkAnswers": "Verificar respostas",
+  "progress": "Progresso",
+  "searchVocabulary": "Pesquisar vocabulário",
+  "nav_questions": "Perguntas",
+  "nav_learn": "Aprender",
+  "nav_videos": "Vídeos",
+  "nav_vocab": "Vocabulário",
+  "play_audio": "Reproduzir áudio",
+  "check_answers": "Verificar respostas",
+  "search_vocab": "Pesquisar vocabulário"
+}

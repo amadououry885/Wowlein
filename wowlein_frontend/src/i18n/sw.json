@@ -1,0 +1,22 @@
+{
+  "appName": "Wowlein",
+  "languages": "Lugha",
+  "questions": "Maswali",
+  "learn": "Jifunze",
+  "videos": "Video",
+  "vocabulary": "Msamiati",
+  "askQuestion": "Uliza swali",
+  "interfaceLanguage": "Lugha ya mfumo",
+  "changeLanguage": "Badilisha lugha",
+  "playAudio": "Cheza sauti",
+  "checkAnswers": "Kagua majibu",
+  "progress": "Maendeleo",
+  "searchVocabulary": "Tafuta msamiati",
+  "nav_questions": "Maswali",
+  "nav_learn": "Jifunze",
+  "nav_videos": "Video",
+  "nav_vocab": "Msamiati",
+  "play_audio": "Cheza sauti",
+  "check_answers": "Kagua majibu",
+  "search_vocab": "Tafuta msamiati"
+}
